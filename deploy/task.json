@@ -1,0 +1,23 @@
+{
+  "id": "rev_m_after_the_bell",
+  "name": "После звонка",
+  "category": "rev",
+  "difficulty": "medium",
+  "suggested_static_score": 250,
+  "flag": "vka{b3ll_l4t3r}",
+  "flag_comparison": "exact, case sensitive",
+  "description_file": "../give/README.md",
+  "public_files": [
+    "README.md",
+    "bell",
+    "bell.exe",
+    "auditorium.rpl",
+    "service_note.txt"
+  ],
+  "hints_in_order": [
+    "Состояние — не только координаты. Посмотрите, когда обновляются направление, звонок и накопитель.",
+    "Одна отметка соответствует восьми жестам: это всего 4^8 вариантов на блок. Снимок следующего блока раскрывается из предыдущего состояния."
+  ],
+  "deployment": "offline attachment; no remote checker or daemon",
+  "note": "Organizer reference metadata, NOT a drop-in import format for a specific platform."
+}

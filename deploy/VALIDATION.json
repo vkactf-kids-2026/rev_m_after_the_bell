@@ -1,0 +1,48 @@
+{
+  "WINDOWS": {
+    "task": "rev_m_after_the_bell",
+    "platform": "windows-x86_64",
+    "binary_sha256": "8eb5c3c1399fe4c11cc62ee4819f68de919f0a06e3f8410ad03d2883484b70aa",
+    "asset_sha256": "24b813fc855f674f6d3dedad6052fdd0d37fad7d754eb10fcab8b1c57b196ac6",
+    "public_files": {
+      "auditorium.rpl": "24b813fc855f674f6d3dedad6052fdd0d37fad7d754eb10fcab8b1c57b196ac6",
+      "bell": "d9ff5e4578d9d04361c37de75f9558139ea3c429650e7f4f6db30e6a4f1710e9",
+      "bell.exe": "8eb5c3c1399fe4c11cc62ee4819f68de919f0a06e3f8410ad03d2883484b70aa",
+      "README.md": "053852a68a6f6ded690943dba0a717171f6e23f0c843d1734ddc1b13f9b90377",
+      "service_note.txt": "e33676059a8f9a2e64250adaa266daa24b2fb396e5ce3706e1ce10980576346b"
+    },
+    "passed": true,
+    "checks": [
+      "solver runs isolated from private files and recovers the exact flag",
+      "correct flag accepted through argv and stdin; help works",
+      "18 invalid inputs rejected, including the old flag and every one-character body mutation",
+      "missing, truncated and corrupted public assets handled without a crash",
+      "public handout has no private code, solution, or plaintext ASCII/UTF16 flag",
+      "2 alternate generated instances solved and accepted; generation deterministic",
+      "every route block exhaustively enumerated and confirmed unique, including alternate boards"
+    ]
+  },
+  "LINUX": {
+    "task": "rev_m_after_the_bell",
+    "platform": "linux-x86_64",
+    "binary_sha256": "d9ff5e4578d9d04361c37de75f9558139ea3c429650e7f4f6db30e6a4f1710e9",
+    "asset_sha256": "24b813fc855f674f6d3dedad6052fdd0d37fad7d754eb10fcab8b1c57b196ac6",
+    "public_files": {
+      "README.md": "053852a68a6f6ded690943dba0a717171f6e23f0c843d1734ddc1b13f9b90377",
+      "auditorium.rpl": "24b813fc855f674f6d3dedad6052fdd0d37fad7d754eb10fcab8b1c57b196ac6",
+      "bell": "d9ff5e4578d9d04361c37de75f9558139ea3c429650e7f4f6db30e6a4f1710e9",
+      "bell.exe": "8eb5c3c1399fe4c11cc62ee4819f68de919f0a06e3f8410ad03d2883484b70aa",
+      "service_note.txt": "e33676059a8f9a2e64250adaa266daa24b2fb396e5ce3706e1ce10980576346b"
+    },
+    "passed": true,
+    "checks": [
+      "solver runs isolated from private files and recovers the exact flag",
+      "correct flag accepted through argv and stdin; help works",
+      "18 invalid inputs rejected, including the old flag and every one-character body mutation",
+      "missing, truncated and corrupted public assets handled without a crash",
+      "public handout has no private code, solution, or plaintext ASCII/UTF16 flag",
+      "2 alternate generated instances solved and accepted; generation deterministic",
+      "every route block exhaustively enumerated and confirmed unique, including alternate boards"
+    ]
+  }
+}
